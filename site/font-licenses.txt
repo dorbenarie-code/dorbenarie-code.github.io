@@ -5,10 +5,10 @@ WOFF2 format. The font files were obtained from Fontsource at build time. Each t
 licensed under the SIL Open Font License, Version 1.1, which is reproduced in full below.
 The copyright notices are those embedded in the served font files.
 
-Space Grotesk (weight 600)
-Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+Inter Tight (weights 500 and 600)
+Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)
 
-Inter (weights 400 and 600)
+Inter (weights 400, 500 and 600)
 Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 
 JetBrains Mono (weight 400)

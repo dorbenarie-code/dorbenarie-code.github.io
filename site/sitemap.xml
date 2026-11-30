@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://dorbenarie-code.github.io/</loc></url>
-  <url><loc>https://dorbenarie-code.github.io/projects/rosterpilot/</loc></url>
+  <url><loc>https://dorbenarie-code.github.io/projects/guarded-repair-lab/</loc></url>
   <url><loc>https://dorbenarie-code.github.io/projects/businessjournal/</loc></url>
+  <url><loc>https://dorbenarie-code.github.io/projects/rosterpilot/</loc></url>
   <url><loc>https://dorbenarie-code.github.io/projects/invoiceflow/</loc></url>
   <url><loc>https://dorbenarie-code.github.io/projects/chronos-core/</loc></url>
 </urlset>
